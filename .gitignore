@@ -1,0 +1,10 @@
+# Docker
+**/.DS_Store
+**/node_modules/
+
+# Grafana, Loki, Prometheus persistent data (если когда-то появится)
+**/data/
+**/storage/
+
+# Резервные файлы
+*.bak.*
